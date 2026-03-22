@@ -1,4 +1,8 @@
-## Hi there 👋
+# Hi, I'm Atharav Balaji Khonde 👋
+- 🎓 B.Tech in Computer Science and Engineering(AIML) from VIT Bhopal university
+- 📅 1st year student
+- 👥 Batch-(2025-2029)
+- 💡 I hope to learn good problem solving skills,approaches and methods,fundamentals,basic and core concepts of AIML and Real world based skills
 
 <!--
 **atharav20/atharav20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
